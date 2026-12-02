@@ -10,7 +10,8 @@ from aiogram.filters import CommandStart
 from aiogram.types import Message
 
 # Токен берётся из переменной окружения BOT_TOKEN (выдаёт @BotFather).
-BOT_TOKEN = "9009116909:AAGU4MDKgp8GZ14KGIk4blj2FV5cr9lJi1A"
+BOT_TOKEN = "9009116909:AAESTwADQFbcmS2-i85Hp5e2CLSqWz6kLw4"
+
 
 # Необязательно: твой Telegram ID (узнать можно у @userinfobot).
 # Если указан, бот будет присылать тебе уведомление, когда кто-то напишет ГАЙД.
